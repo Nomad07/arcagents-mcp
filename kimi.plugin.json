@@ -1,0 +1,21 @@
+{
+  "name": "arcagents-mcp",
+  "version": "1.0.1",
+  "description": "Read-only ERC-8004 agent data on Arc for AI assistants.",
+  "keywords": ["mcp", "model-context-protocol", "arc", "erc-8004", "ai-agents", "x402", "usdc", "stdio"],
+  "homepage": "https://www.arcagents.app/",
+  "license": "MIT",
+  "mcpServers": {
+    "arcagents": {
+      "command": "npx",
+      "args": ["-y", "arcagents-mcp"]
+    }
+  },
+  "interface": {
+    "displayName": "Arc Agents",
+    "shortDescription": "Read-only ERC-8004 agent data on Arc for AI assistants.",
+    "longDescription": "Arc Agents MCP gives AI assistants access to ERC-8004 agent identity, metadata, reputation and validation data from Arc Mainnet through a single tool, get_agent_data. Each successful request costs $0.002 USDC, paid with x402 from a wallet you control.",
+    "developerName": "Nomad07",
+    "websiteURL": "https://www.arcagents.app/"
+  }
+}

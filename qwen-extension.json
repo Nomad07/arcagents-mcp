@@ -1,0 +1,20 @@
+{
+  "name": "arcagents-mcp",
+  "version": "1.0.1",
+  "displayName": "Arc Agents",
+  "description": "Read-only ERC-8004 agent data on Arc for AI assistants.",
+  "mcpServers": {
+    "arcagents": {
+      "command": "npx",
+      "args": ["-y", "arcagents-mcp"]
+    }
+  },
+  "settings": [
+    {
+      "name": "EVM Private Key",
+      "description": "A dedicated EVM wallet private key used to pay $0.002 USDC per successful x402 request.",
+      "envVar": "EVM_PRIVATE_KEY",
+      "sensitive": true
+    }
+  ]
+}
